@@ -1,0 +1,26 @@
+@use 'variaveis';
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: variaveis.$fontePrincipal;
+}
+
+body{
+    background-color: variaveis.$corFundo;
+}
+
+.container{
+    max-width: variaveis.$container;
+    width:100%;
+    margin:0 auto;
+}
+
+img{
+    max-width:100%;
+}
+
+section{
+    padding:56px 0;
+}

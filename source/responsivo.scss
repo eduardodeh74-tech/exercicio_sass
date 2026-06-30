@@ -1,0 +1,42 @@
+@use 'variaveis';
+
+@media screen and (max-width: variaveis.$desktop){
+
+    .container{
+        max-width:90%;
+    }
+
+    .lista-produtos{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media screen and (max-width: variaveis.$tablet){
+
+    .sobre-loja{
+        display:block;
+
+        img{
+            width:100%;
+            margin-bottom:24px;
+        }
+
+        .texto{
+            width:100%;
+        }
+    }
+
+    .lista-produtos{
+        grid-template-columns:1fr;
+    }
+
+    header{
+
+        .container{
+            flex-direction:column;
+            gap:16px;
+        }
+    }
+
+}

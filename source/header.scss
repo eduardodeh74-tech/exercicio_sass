@@ -1,0 +1,27 @@
+@use 'variaveis';
+
+header{
+    background-color: variaveis.$corPrincipal;
+    padding:16px 0;
+
+    .container{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    h1{
+        color: variaveis.$corBranca;
+    }
+
+    nav{
+        display:flex;
+        gap:24px;
+
+        a{
+            color: variaveis.$corBranca;
+            text-decoration:none;
+            font-weight:bold;
+        }
+    }
+}

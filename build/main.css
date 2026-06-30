@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto, sans-serif;
+}
+
+body {
+  background-color: #f5f6fa;
+}
+
+.container {
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+section {
+  padding: 56px 0;
+}
+
+header {
+  background-color: #182C61;
+  padding: 16px 0;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  color: #fff;
+}
+header nav {
+  display: flex;
+  gap: 24px;
+}
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+body {
+  background-color: rgb(247, 241, 241);
+}
+
+.sobre-loja {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.sobre-loja img {
+  width: 40%;
+  border-radius: 8px;
+}
+.sobre-loja .texto {
+  width: 60%;
+}
+.sobre-loja h2 {
+  color: #182C61;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #182C61;
+  padding-bottom: 8px;
+}
+.sobre-loja p {
+  line-height: 1.6;
+}
+
+.produtos h2 {
+  color: #182C61;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #182C61;
+  padding-bottom: 8px;
+}
+
+.lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 8px;
+}
+.produto h3 {
+  margin: 12px 0;
+  font-size: 18px;
+}
+.produto p {
+  margin-bottom: 16px;
+}
+.produto button {
+  width: 100%;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #73d165;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.produto button:hover {
+  background-color: #4cd137;
+}
+
+@media screen and (max-width: 1023px) {
+  .container {
+    max-width: 90%;
+  }
+  .lista-produtos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 767px) {
+  .sobre-loja {
+    display: block;
+  }
+  .sobre-loja img {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+  .sobre-loja .texto {
+    width: 100%;
+  }
+  .lista-produtos {
+    grid-template-columns: 1fr;
+  }
+  header .container {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+/*# sourceMappingURL=main.scss.map */

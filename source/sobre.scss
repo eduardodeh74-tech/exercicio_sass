@@ -1,0 +1,27 @@
+@use 'variaveis';
+
+.sobre-loja{
+    display:flex;
+    gap:32px;
+    align-items:center;
+
+    img{
+        width:40%;
+        border-radius:8px;
+    }
+
+    .texto{
+        width:60%;
+    }
+
+    h2{
+        color: variaveis.$corTitulo;
+        margin-bottom:16px;
+        border-bottom:2px solid variaveis.$corPrincipal;
+        padding-bottom:8px;
+    }
+
+    p{
+        line-height:1.6;
+    }
+}

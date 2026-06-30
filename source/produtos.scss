@@ -1,0 +1,17 @@
+.product-button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #44bd32;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.product-button:hover {
+  background-color: #4cd137;
+  transform: scale(1.02);
+}

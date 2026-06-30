@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    background:#1d3f91;
+    color:white;
+    padding:20px 0;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+.sobre{
+    padding:40px 0;
+}
+
+.sobre-loja{
+    display:flex;
+    gap:30px;
+}
+
+.sobre img{
+    width:400px;
+}
+
+.texto h2{
+    margin-bottom:10px;
+}
+
+.produtos{
+    padding:40px 0;
+}
+
+.produtos h2{
+    margin-bottom:20px;
+}
+
+.lista-produtos{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+}
+
+.produto img{
+    width:100%;
+}
+
+.produto h3{
+    font-size:16px;
+    margin:10px 0;
+}
+
+button{
+    background:#1d3f91;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    cursor:pointer;
+}
+
+h2{
+    border-bottom: 2px solid #1d3f91;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    color:#1d3f91;
+}
+
+
+
+@media screen and (max-width:1023px){
+
+.lista-produtos{
+grid-template-columns: repeat(2,1fr);
+}
+
+.sobre-conteudo{
+flex-direction:column;
+}
+
+.sobre-conteudo img{
+width:100%;
+}
+
+}
+
+
+@media screen and (max-width:640px){
+
+.header-container{
+flex-direction:column;
+align-items:flex-start;
+}
+
+nav{
+margin-top:10px;
+}
+
+.lista-produtos{
+grid-template-columns:1fr;
+}
+
+}
